@@ -1,14 +1,10 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-
-
-int main(){
+void showMenu(){
     char option;
     int first,second,result;
-    do
-    {
-        printf("-------CALCULATOR-------\n");
+    printf("-------CALCULATOR-------\n");
         printf("\n\n");
         printf("Select Your Operator(+ , - , x , /)\n");
         scanf("%c",&option);
@@ -16,12 +12,13 @@ int main(){
         scanf("%d",&first);
         printf("Enter Your Second Num:\n");
         scanf("%d",&second);
-        if (option == '+')
+    if (option == '+')
 
         {
             result=first+second;
             printf("RESULT---->");
             printf("\t%d + %d = %d",first,second,result);
+            showMenu();
             
         }
         else if (option == '-')
@@ -29,6 +26,7 @@ int main(){
            result=first-second;
            printf("RESULT---->");
            printf("\t%d - %d = %d",first,second,result);
+           showMenu();
            
         }
         else if (option == 'x')
@@ -36,25 +34,28 @@ int main(){
             result=first*second;
             printf("RESULT---->");
             printf("\t%d x %d = %d",first,second,result);
+            showMenu();
         }
         else if (option =='/')
         {
             result=first/second;
             printf("RESULT---->");
             printf("\t%d / %d = %d",first,second,result);
+            showMenu();
         }
-        
-        
-        
-        
-        
+        else{
+            exit(0);
+        }
 
-        
-    } while (option == 'e');
+}
+
+
+
+int main(){
+   
+    showMenu();
     
-
-
-
+        
 
 
 
