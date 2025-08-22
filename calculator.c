@@ -31,6 +31,20 @@ int main(){
            printf("\t%d - %d = %d",first,second,result);
            
         }
+        else if (option == 'x')
+        {
+            result=first*second;
+            printf("RESULT---->");
+            printf("\t%d x %d = %d",first,second,result);
+        }
+        else if (option =='/')
+        {
+            result=first/second;
+            printf("RESULT---->");
+            printf("\t%d / %d = %d",first,second,result);
+        }
+        
+        
         
         
         
